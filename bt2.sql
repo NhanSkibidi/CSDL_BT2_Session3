@@ -1,0 +1,12 @@
+create 
+CREATE TABLE SHIPPERS (
+ShipperID INT PRIMARY KEY IDENTITY(1,1),
+ShipperName VARCHAR(255),
+Phone VARCHAR(20)
+
+);
+INSERT INTO SHIPPERS (ShipperName, Phone)
+VALUES ('Giao Hang Nhanh', '0901234567' );
+
+INSERT INTO SHIPPERS 
+VALUES ('Viettel Post' );
